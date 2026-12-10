@@ -10,6 +10,12 @@
             box-sizing:border-box;
         }
 
+        html {
+            color-scheme: light;
+            scrollbar-color: #cbd5e1 transparent;
+            zoom: 0.9;
+        }
+
         body {
             margin:0;
             background:#f8fafc;
@@ -361,7 +367,7 @@
                 <div>
                     <label for="tower">Tower <b>*</b></label>
                     <input id="tower" name="tower" type="text"
-                           placeholder="Masukkan nama tower" value="{{ old('tower') }}" required>
+                           placeholder="San Francisco Bay" value="{{ old('tower') }}" required>
                 </div>
                 <div>
                     <label for="floor">Lantai <b>*</b></label>
